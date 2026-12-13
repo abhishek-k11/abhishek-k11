@@ -120,7 +120,7 @@ I have **2+ years** of shipping production systems, from secure APIs to computer
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=abhishek-k11&theme=tokyo-night&hide_border=true&area=true" />
+  <img width="100%" src="https://ghchart.rshah.org/36BCF7/abhishek-k11" alt="Contribution calendar" />
 </p>
 
 ---
