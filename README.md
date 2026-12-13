@@ -111,7 +111,7 @@ I have **2+ years** of shipping production systems, from secure APIs to computer
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abhishek-k11&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&hide=contribs&title_color=36BCF7" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=abhishek-k11&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&hide=contribs&title_color=36BCF7" height="165" />
   <img src="https://streak-stats.demolab.com?user=abhishek-k11&theme=tokyonight&hide_border=true" height="165" />
 </p>
 
