@@ -1,148 +1,109 @@
-<!-- Banner -->
+<!-- ═══════════════ HEADER ═══════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Abhishek%20Kumar&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Asterwoin%20%E2%80%A2%20Software%20Engineer&descAlignY=58&descSize=18" width="100%" />
-</p>
-
-<!-- Typing tagline -->
-<p align="center">
-  <a href="https://asterwoin.com/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=640&lines=Production-grade+backends+%26+real-time+data;Computer+vision+with+YOLO+%2B+OpenCV;Unity+simulators%2C+VR+%26+multiplayer+XR;LeetCode+Top+2%25+%E2%80%A2+1900%2B+problems+solved" alt="Typing SVG" />
-  </a>
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=230&section=header&text=ABHISHEK%20KUMAR&fontSize=60&fontColor=e0e0ff&animation=twinkling&fontAlignY=42&desc=%E2%9C%A6%20Asterwoin%20%E2%9C%A6&descSize=20&descAlignY=64&descAlign=50" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://asterwoin.com/"><img src="https://img.shields.io/badge/Portfolio-asterwoin.com-111?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/abhishek-k11"><img src="https://img.shields.io/badge/LinkedIn-abhishek--k11-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://x.com/not__abhii"><img src="https://img.shields.io/badge/X-@not__abhii-000?style=for-the-badge&logo=x&logoColor=white" /></a>
-  <a href="mailto:AbhishekKumar@Asterwoin.com"><img src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=abhishek-k11&style=for-the-badge&color=2c5364&label=Profile+views" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=22&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=720&height=50&lines=%E2%9C%A6+Software+Engineer+%E2%9C%A6;Backends+that+never+blink;Machines+that+can+see;Worlds+you+can+walk+into" alt="tagline" />
 </p>
 
----
+<p align="center">
+  <a href="https://asterwoin.com/"><img src="https://img.shields.io/badge/%E2%9C%A6%20asterwoin.com-1a1636?style=for-the-badge&logo=firefoxbrowser&logoColor=A78BFA" /></a>
+  <a href="https://www.linkedin.com/in/abhishek-k11/"><img src="https://img.shields.io/badge/LinkedIn-1a1636?style=for-the-badge&logo=linkedin&logoColor=A78BFA" /></a>
+  <a href="mailto:AbhishekKumar@Asterwoin.com"><img src="https://img.shields.io/badge/Mail%20me-1a1636?style=for-the-badge&logo=maildotru&logoColor=A78BFA" /></a>
+  <a href="https://leetcode.com/u/abhishek_k11/"><img src="https://img.shields.io/badge/LeetCode-1a1636?style=for-the-badge&logo=leetcode&logoColor=FFA116" /></a>
+  <a href="https://www.codechef.com/users/fever_note_00"><img src="https://img.shields.io/badge/CodeChef-1a1636?style=for-the-badge&logo=codechef&logoColor=D0A77B" /></a>
+</p>
 
-## 🧭 About me
+<br/>
 
-I build software where **solid backend engineering meets immersive, real-time experiences**. I have 2+ years of shipping production systems, from secure APIs to computer vision pipelines to 3D worlds people walk around in.
+<!-- ═══════════════ ABOUT ═══════════════ -->
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=1500&pause=100000&color=A78BFA&vCenter=true&width=500&height=40&repeat=false&lines=%E2%9F%A1+%2F%2F+WHOAMI" alt="whoami" />
 
-```yaml
-name:      Abhishek Kumar  (aka Asterwoin)
-role:      Software Engineer · Co-founder & ex-Head of Development @ Exrnxt Labs
-based_in:  India  (Pune / Indore)
-focus:
-  - backend:  ASP.NET Core, Node.js, REST, JWT, real-time data routing
-  - vision:   YOLO, OpenCV, RAG + ChromaDB, LLM integrations
-  - xr_3d:    Unity (URP, XR Toolkit, Netcode), Three.js, WebGL, WebRTC
-loves:      hard algorithm problems, simulators, systems that scale
+```js
+const abhishek = {
+  alias:      "Asterwoin",
+  craft:      ["backend systems", "computer vision", "real-time 3D & XR"],
+  experience: "2+ years shipping production software",
+  journey: {
+    "2024–26": "Co-founder & Head of Development @ Exrnxt Labs",
+    "2023–24": "Freelance engineer · Unity simulators & VR",
+    "2022–23": "Full-stack (MERN) @ Fore Excel",
+  },
+  mindset:    "If it runs, make it fast. If it's fast, make it feel alive.",
+};
 ```
 
-**🛣️ Journey so far**
+> I live at the point where **solid engineering meets immersive experiences**: secure APIs that move data in real time, vision models that understand what a camera sees, and 3D worlds people can actually step into.
 
-- **2024 – 2026 · Exrnxt Labs:** co-founded the company and ran development. We shipped smart city 3D twins, defense and education simulators, AI crowd detection, an institute voice AI and enterprise portals.
-- **2023 – 2024 · Freelance:** Unity simulators and VR experiences for clients (remote).
-- **2023 · Fore Excel:** full-stack MERN developer, after a front-end internship in 2022–23.
+<br/>
 
----
-
-## 🚀 Featured work
+<!-- ═══════════════ WHAT I BUILD ═══════════════ -->
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=1500&pause=100000&color=A78BFA&vCenter=true&width=500&height=40&repeat=false&lines=%E2%9F%A1+%2F%2F+WHAT+I+BUILD" alt="what I build" />
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h4>🏙️ Smart City 3D</h4>
-      Interactive 3D city twin driven by live data.<br/>
-      <sub><code>Unity</code> <code>Real-time data</code> <code>3D</code></sub>
+    <td align="center" width="33%">
+      <h3>⚙️</h3>
+      <b>Backend Systems</b><br/>
+      <sub>Secure REST APIs, auth and real-time data routing at production scale</sub>
     </td>
-    <td width="50%" valign="top">
-      <h4>👥 AI Crowd Detection</h4>
-      Real-time crowd monitoring from camera feeds.<br/>
-      <sub><code>YOLO</code> <code>OpenCV</code> <code>Python</code></sub>
+    <td align="center" width="33%">
+      <h3>👁️</h3>
+      <b>Computer Vision & AI</b><br/>
+      <sub>Detection pipelines, RAG and LLM-powered voice assistants</sub>
     </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h4>🎯 Defense Simulator</h4>
-      Immersive training simulator.<br/>
-      <sub><code>Unity</code> <code>XR</code> <code>C#</code></sub>
-    </td>
-    <td valign="top">
-      <h4>🎙️ Institute Voice AI</h4>
-      Voice assistant for educational institutes.<br/>
-      <sub><code>LLM APIs</code> <code>RAG</code> <code>ChromaDB</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h4>🚀 Space Scraper VR</h4>
-      Virtual reality experience.<br/>
-      <sub><code>Unity</code> <code>VR</code></sub>
-    </td>
-    <td valign="top">
-      <h4>🎬 Casting Platform</h4>
-      Full-stack platform for casting workflows.<br/>
-      <sub><code>MERN</code> <code>JWT</code> <code>AWS</code></sub>
+    <td align="center" width="33%">
+      <h3>🌌</h3>
+      <b>3D, XR & Simulation</b><br/>
+      <sub>Digital twins, VR training and multiplayer 3D on desktop and web</sub>
     </td>
   </tr>
 </table>
 
-<details>
-  <summary><b>More projects</b></summary>
-  <br/>
+<br/>
 
-  - 🏛️ **Architectural Vis:** real-time architectural walkthroughs
-  - 🎓 **Education Simulators:** hands-on learning simulations
-  - 🏢 **Enterprise Portals:** secure internal platforms for businesses
-</details>
-
----
-
-## 🛠️ Tech stack
-
-| Area | Tools |
-|---|---|
-| **Languages** | <img src="https://skillicons.dev/icons?i=cs,cpp,js,py,html,css" /> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=dotnet,nodejs,express" /> &nbsp; ASP.NET MVC · REST · JWT |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap" /> |
-| **3D / XR** | <img src="https://skillicons.dev/icons?i=unity,threejs" /> &nbsp; URP · XR Toolkit · Netcode · Addressables · WebRTC · WebGL |
-| **AI / Vision** | <img src="https://skillicons.dev/icons?i=opencv" /> &nbsp; YOLO · RAG · ChromaDB · Crawl4AI · LLM APIs |
-| **Data & Cloud** | <img src="https://skillicons.dev/icons?i=mysql,mongodb,aws,linux,git,github" /> &nbsp; EC2 · S3 · CI/CD |
-
----
-
-## 🏆 Competitive programming
-
-<p>
-  <img src="https://img.shields.io/badge/LeetCode-Top%202%25%20·%20Max%202042-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Solved-1900%2B-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" /><br/>
-  <img src="https://img.shields.io/badge/Codeforces-Specialist%20·%201476-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" />
-  <img src="https://img.shields.io/badge/CodeChef-1712-5B4638?style=for-the-badge&logo=codechef&logoColor=white" />
-</p>
-
-- 🥇 **All India Rank 12** in IIT Guwahati Technothlon
-- 🎖️ **NTSE** qualified
-- 🏅 Gold medals in the Cyber and Mathematics Olympiads, plus Rank 65 in Delhi at the Cyber Olympiad Level 2 stage
-
----
-
-## 📊 GitHub activity
+<!-- ═══════════════ STACK ═══════════════ -->
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=1500&pause=100000&color=A78BFA&vCenter=true&width=500&height=40&repeat=false&lines=%E2%9F%A1+%2F%2F+ARSENAL" alt="arsenal" />
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=abhishek-k11&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishek-k11&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=abhishek-k11&theme=tokyonight&hide_border=true" />
-</p>
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=abhishek-k11&theme=tokyo-night&hide_border=true&area=true" />
-</p>
-
----
-
-<p align="center">
-  <b>Let's build something real-time, intelligent or immersive.</b><br/>
-  <sub>Reach out at <a href="mailto:AbhishekKumar@Asterwoin.com">AbhishekKumar@Asterwoin.com</a> or through <a href="https://asterwoin.com/">asterwoin.com</a></sub>
+  <img src="https://skillicons.dev/icons?i=cs,cpp,js,py,dotnet,nodejs,express,react,nextjs&theme=dark&perline=9" /><br/>
+  <img src="https://skillicons.dev/icons?i=unity,threejs,opencv,tailwind,mysql,mongodb,aws,linux,git&theme=dark&perline=9" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%" />
+  <code>ASP.NET Core</code> <code>JWT</code> <code>YOLO</code> <code>RAG</code> <code>ChromaDB</code> <code>Crawl4AI</code>
+  <code>XR Interaction Toolkit</code> <code>Unity Netcode</code> <code>URP</code> <code>WebRTC</code> <code>WebGL</code> <code>CI/CD</code>
+</p>
+
+<br/>
+
+<!-- ═══════════════ COMPETITIVE PROGRAMMING ═══════════════ -->
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=1500&pause=100000&color=A78BFA&vCenter=true&width=500&height=40&repeat=false&lines=%E2%9F%A1+%2F%2F+THE+ARENA" alt="the arena" />
+
+<p align="center">
+  <a href="https://leetcode.com/u/abhishek_k11/">
+    <img src="https://leetcard.jacoblin.cool/abhishek_k11?theme=dark&font=Orbitron&border=0&radius=14" alt="LeetCode stats" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://leetcode.com/u/abhishek_k11/"><img src="https://img.shields.io/badge/LeetCode-Top%202%25%20·%20Max%202042%20·%201900%2B%20solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=1a1636" /></a><br/>
+  <a href="https://www.codechef.com/users/fever_note_00"><img src="https://img.shields.io/badge/CodeChef-1712%20·%20340%2B%20solved-D0A77B?style=for-the-badge&logo=codechef&logoColor=white&labelColor=1a1636" /></a>
+  <img src="https://img.shields.io/badge/Codeforces-Specialist%20·%201476-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=1a1636" />
+</p>
+
+<p align="center">
+  🥇 <b>AIR 12</b> · IIT Guwahati Technothlon &nbsp;✦&nbsp; 🎖️ <b>NTSE</b> qualified &nbsp;✦&nbsp; 🏅 <b>Gold</b> in the Cyber and Maths Olympiads
+</p>
+
+<br/>
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=500&size=16&duration=4000&pause=1500&color=C4B5FD&center=true&vCenter=true&width=600&lines=Got+something+real-time%2C+intelligent+or+immersive%3F;Let's+build+it+together+%E2%9C%A6" alt="footer" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%" />
 </p>
