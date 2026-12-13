@@ -1,76 +1,128 @@
-<h1 align="center">Hi, I'm Abhishek Kumar 👋</h1>
+<!-- Banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=240&section=header&text=Abhishek%20Kumar&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer&descAlignY=62&descSize=28" width="100%" />
+</p>
+
+<!-- Typing tagline -->
+<p align="center">
+  <a href="https://asterwoin.com/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1200&color=36BCF7&center=true&vCenter=true&width=900&height=60&lines=Production-grade+backends+%26+real-time+data;Computer+vision+with+YOLO+%2B+OpenCV;Unity+simulators%2C+VR+%26+multiplayer+XR;LeetCode+Top+2%25+%E2%80%A2+1900%2B+problems+solved" alt="Typing SVG" />
+  </a>
+</p>
 
 <p align="center">
-  <b>Software Engineer</b> · Backend Systems · Computer Vision · Real-time 3D & XR
+  <a href="https://asterwoin.com/"><img src="https://img.shields.io/badge/Portfolio-asterwoin.com-111?style=for-the-badge&logo=googlechrome&logoColor=white" height="34" /></a>
+  <a href="https://www.linkedin.com/in/abhishek-k11/"><img src="https://img.shields.io/badge/LinkedIn-abhishek--k11-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="34" /></a>
+  <a href="https://leetcode.com/u/abhishek_k11/"><img src="https://img.shields.io/badge/LeetCode-abhishek__k11-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" height="34" /></a>
+  <a href="https://www.codechef.com/users/fever_note_00"><img src="https://img.shields.io/badge/CodeChef-fever__note__00-5B4638?style=for-the-badge&logo=codechef&logoColor=white" height="34" /></a>
 </p>
 
 <p align="center">
-  <a href="https://asterwoin.com/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/abhishek-k11/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://leetcode.com/u/abhishek_k11/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-  <a href="https://www.codechef.com/users/fever_note_00"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
+  <img src="https://komarev.com/ghpvc/?username=abhishek-k11&style=for-the-badge&color=2c5364&label=Profile+views" height="30" />
 </p>
 
 ---
 
-### 👨‍💻 About Me
+## 🧭 About Me
 
-I'm a software engineer with **2+ years of experience** building production systems. My work spans secure backends, computer vision pipelines and real-time 3D applications.
+### I build software where **solid backend engineering meets immersive, real-time experiences**.
 
-- 🚀 Co-founded **Exrnxt Labs** and led its engineering as **Head of Development** (2024 – 2026)
-- ⚙️ Build scalable backends with **ASP.NET Core, Node.js and REST APIs**, including JWT auth and real-time data flow
-- 👁️ Work on **computer vision and AI** with YOLO, OpenCV, RAG pipelines and LLM integrations
-- 🥽 Create **interactive 3D and XR** experiences with Unity, Three.js and WebGL
-- 🧠 Love problem solving: **LeetCode Top 2%** with 1900+ problems solved
+I have **2+ years** of shipping production systems, from secure APIs to computer vision pipelines to 3D worlds people walk around in.
 
----
+- ⚙️ **Backend:** ASP.NET Core, Node.js, REST APIs, JWT auth, real-time data routing
+- 👁️ **Computer Vision & AI:** YOLO, OpenCV, RAG with ChromaDB, LLM integrations
+- 🥽 **3D & XR:** Unity (URP, XR Toolkit, Netcode), Three.js, WebGL, WebRTC
+- 🧠 **Problem solving:** LeetCode Top 2%, with 1900+ problems solved
 
-### 🛠️ Tech Stack
+## 🛣️ Journey So Far
 
-**Languages**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cs,cpp,js,py,html,css" alt="Languages" />
-</p>
-
-**Backend & Databases**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=dotnet,nodejs,express,mysql,mongodb" alt="Backend" />
-</p>
-
-**Frontend & 3D**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,threejs,unity" alt="Frontend and 3D" />
-</p>
-
-**AI, Cloud & Tools**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=opencv,aws,linux,git,github" alt="Tools" />
-</p>
+| | Role | Company | Period |
+|:-:|:--|:--|:--|
+| 🚀 | **Co-Founder & Head of Development** | Exrnxt Labs | 2024 – 2026 |
+| 💻 | **Freelance Software Engineer** (Unity simulators & VR) | Remote | 2023 – 2024 |
+| 🌐 | **Full-Stack Developer** (MERN) | Fore Excel | 2023 |
+| 🎨 | **Front-End Intern** | Fore Excel | 2022 – 2023 |
 
 ---
 
-### 💼 Experience
+## 🚀 Featured Work
 
-| Role | Company | Period |
-|:--|:--|:--|
-| Co-Founder & Head of Development | Exrnxt Labs | Sep 2024 – Jun 2026 |
-| Freelance Software Engineer | Self-employed | Oct 2023 – Aug 2024 |
-| Full-Stack Developer (MERN) | Fore Excel | May 2023 – Aug 2023 |
-| Front-End Intern | Fore Excel | Dec 2022 – Feb 2023 |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏙️ Smart City 3D</h3>
+      Interactive 3D city twin driven by live data.<br/><br/>
+      <code>Unity</code> <code>Real-time data</code> <code>3D</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>👥 AI Crowd Detection</h3>
+      Real-time crowd monitoring from camera feeds.<br/><br/>
+      <code>YOLO</code> <code>OpenCV</code> <code>Python</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>🎯 Immersive Training Simulator</h3>
+      Scenario-based XR training environment.<br/><br/>
+      <code>Unity</code> <code>XR</code> <code>C#</code>
+    </td>
+    <td valign="top">
+      <h3>🎙️ Institute Voice AI</h3>
+      Voice assistant for educational institutes.<br/><br/>
+      <code>LLM APIs</code> <code>RAG</code> <code>ChromaDB</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>🚀 Space Scraper VR</h3>
+      Virtual reality space experience.<br/><br/>
+      <code>Unity</code> <code>VR</code>
+    </td>
+    <td valign="top">
+      <h3>🎬 Casting Platform</h3>
+      Full-stack platform for casting workflows.<br/><br/>
+      <code>MERN</code> <code>JWT</code> <code>AWS</code>
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary><b>More projects</b></summary>
+  <br/>
+
+- 🏛️ **Architectural Vis:** real-time architectural walkthroughs
+- 🎓 **Education Simulators:** hands-on learning simulations
+- 🏢 **Enterprise Portals:** secure internal platforms for businesses
+</details>
 
 ---
 
-### 🏆 Competitive Programming
+## 🛠️ Tech Stack
 
-| Platform | Rating | Solved |
-|:--|:--|:--|
-| <a href="https://leetcode.com/u/abhishek_k11/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" /></a> | **2042** max · Top 2% | 1900+ |
-| <a href="https://www.codechef.com/users/fever_note_00"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=flat-square&logo=codechef&logoColor=white" /></a> | **1712** | 340+ |
-| <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=flat-square&logo=codeforces&logoColor=white" /> | **1476** · Specialist | 150+ |
+| Area | Tools |
+|:--|:--|
+| **Languages** | <img src="https://skillicons.dev/icons?i=cs,cpp,js,py,html,css" height="48" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=dotnet,nodejs,express" height="48" /> &nbsp; ASP.NET MVC · REST · JWT |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap" height="48" /> |
+| **3D / XR** | <img src="https://skillicons.dev/icons?i=unity,threejs" height="48" /> &nbsp; URP · XR Toolkit · Netcode · WebRTC · WebGL |
+| **AI / Vision** | <img src="https://skillicons.dev/icons?i=opencv" height="48" /> &nbsp; YOLO · RAG · ChromaDB · Crawl4AI · LLM APIs |
+| **Data & Cloud** | <img src="https://skillicons.dev/icons?i=mysql,mongodb,aws,linux,git,github" height="48" /> &nbsp; EC2 · S3 · CI/CD |
+
+## 📊 What I Code In Most
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishek-k11&layout=donut&theme=tokyonight&hide_border=true&langs_count=8&card_width=420&title_color=36BCF7" height="300" />
+</p>
+
+---
+
+## 🏆 Competitive Programming
+
+<p align="center">
+  <a href="https://leetcode.com/u/abhishek_k11/"><img src="https://img.shields.io/badge/LeetCode-Top%202%25%20·%20Max%202042%20·%201900%2B%20solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" height="34" /></a><br/>
+  <a href="https://www.codechef.com/users/fever_note_00"><img src="https://img.shields.io/badge/CodeChef-1712%20·%20340%2B%20solved-5B4638?style=for-the-badge&logo=codechef&logoColor=white" height="34" /></a>
+  <img src="https://img.shields.io/badge/Codeforces-Specialist%20·%201476-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" height="34" />
+</p>
 
 <p align="center">
   <a href="https://leetcode.com/u/abhishek_k11/">
@@ -78,10 +130,17 @@ I'm a software engineer with **2+ years of experience** building production syst
   </a>
 </p>
 
-**Other achievements:** All India Rank 12 in IIT Guwahati Technothlon · NTSE qualified · Gold medals in the Cyber and Mathematics Olympiads
+- 🥇 **All India Rank 12** in IIT Guwahati Technothlon
+- 🎖️ **NTSE** qualified
+- 🏅 **Gold medals** in the Cyber and Mathematics Olympiads
 
 ---
 
+<h3 align="center">Let's build something real-time, intelligent or immersive.</h3>
 <p align="center">
-  <i>Open to interesting engineering problems and collaborations. Let's connect on <a href="https://www.linkedin.com/in/abhishek-k11/">LinkedIn</a>.</i>
+  Connect with me on <a href="https://www.linkedin.com/in/abhishek-k11/"><b>LinkedIn</b></a> or visit <a href="https://asterwoin.com/"><b>asterwoin.com</b></a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" />
 </p>
