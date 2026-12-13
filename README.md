@@ -108,10 +108,19 @@ I have **2+ years** of shipping production systems, from secure APIs to computer
 | **AI / Vision** | <img src="https://skillicons.dev/icons?i=opencv" height="48" /> &nbsp; YOLO · RAG · ChromaDB · Crawl4AI · LLM APIs |
 | **Data & Cloud** | <img src="https://skillicons.dev/icons?i=mysql,mongodb,aws,linux,git,github" height="48" /> &nbsp; EC2 · S3 · CI/CD |
 
-## 📊 What I Code In Most
+## 📊 GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=abhishek-k11&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&title_color=36BCF7" height="190" />
+  <img src="https://streak-stats.demolab.com?user=abhishek-k11&theme=tokyonight&hide_border=true" height="190" />
+</p>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishek-k11&layout=donut&theme=tokyonight&hide_border=true&langs_count=8&card_width=420&title_color=36BCF7" height="300" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=abhishek-k11&theme=tokyo-night&hide_border=true&area=true" />
 </p>
 
 ---
