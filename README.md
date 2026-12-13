@@ -119,10 +119,6 @@ I have **2+ years** of shipping production systems, from secure APIs to computer
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishek-k11&layout=donut&theme=tokyonight&hide_border=true&langs_count=8&card_width=420&title_color=36BCF7" height="300" />
 </p>
 
-<p align="center">
-  <img width="100%" src="https://ghchart.rshah.org/36BCF7/abhishek-k11" alt="Contribution calendar" />
-</p>
-
 ---
 
 ## 🏆 Competitive Programming
