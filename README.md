@@ -47,6 +47,13 @@ I have **2+ years** of shipping production systems, from secure APIs to computer
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <h3>👁️ <a href="https://github.com/abhishek-k11/pydantic-ai-vision">pydantic-ai-vision</a> · Open Source</h3>
+      Computer-vision capability for <a href="https://ai.pydantic.dev">Pydantic AI</a> agents: detect objects, count people and flag crowded zones with YOLO. Typed results, tested in CI.<br/><br/>
+      <code>Pydantic AI</code> <code>AI Agents</code> <code>YOLO</code> <code>OpenCV</code> <code>Python</code>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🏙️ Smart City 3D</h3>
       Interactive 3D city twin driven by live data.<br/><br/>
