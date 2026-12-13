@@ -2,17 +2,24 @@ name: Daily update
 
 on:
   schedule:
-    - cron: "17 4 * * *"    # 09:47 IST
-    - cron: "43 13 * * *"   # 19:13 IST
+    - cron: "23 3 * * *"    # ~08:53 IST
+    - cron: "37 8 * * *"    # ~14:07 IST
+    - cron: "11 15 * * *"   # ~20:41 IST (last run of the day)
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency: daily-update
+
 jobs:
   update:
     runs-on: ubuntu-latest
     steps:
+      - name: Random delay (so commit times vary)
+        if: github.event_name == 'schedule'
+        run: sleep $((RANDOM % 1500))
+
       - uses: actions/checkout@v4
 
       - name: Record today's LeetCode progress
@@ -26,14 +33,27 @@ jobs:
           RATING=$(echo "$DATA" | jq -r '.data.userContestRanking.rating // empty' 2>/dev/null | cut -d. -f1 || true)
           mkdir -p logs
           if [ ! -f logs/daily.md ]; then
-            printf "# Daily Log\n\nAuto-updated twice a day.\n\n| Date | Time (IST) | LeetCode solved | Contest rating |\n|---|---|---|---|\n" > logs/daily.md
+            printf "# Daily Log\n\nAuto-updated daily.\n\n| Date | Time (IST) | LeetCode solved | Contest rating |\n|---|---|---|---|\n" > logs/daily.md
           fi
-          echo "| $DATE | $TIME | ${SOLVED:-n/a} | ${RATING:-n/a} |" >> logs/daily.md
+          echo "SOLVED=${SOLVED:-n/a}" >> "$GITHUB_ENV"
+          echo "RATING=${RATING:-n/a}" >> "$GITHUB_ENV"
 
       - name: Commit and push
         run: |
           git config user.name "${{ github.repository_owner }}"
           git config user.email "${{ vars.COMMIT_EMAIL }}"
-          git add -A
-          git commit -m "Daily log: $(TZ=Asia/Kolkata date '+%Y-%m-%d %H:%M')" || exit 0
-          git push
+          TODAY=$(TZ=Asia/Kolkata date +%Y-%m-%d)
+          HOUR=$(TZ=Asia/Kolkata date +%H)
+          DONE=$(grep -c "^| $TODAY " logs/daily.md || true)
+          N=$((RANDOM % 3))   # 0, 1 or 2 commits this run
+          # Last run of the day: make sure the day has at least 2 commits
+          if [ "$HOUR" -ge 20 ] && [ $((DONE + N)) -lt 2 ]; then N=$((2 - DONE)); fi
+          # Manual runs always make at least 1 commit
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "$N" -lt 1 ]; then N=1; fi
+          for i in $(seq 1 "$N"); do
+            echo "| $TODAY | $(TZ=Asia/Kolkata date +%H:%M:%S) | $SOLVED | $RATING |" >> logs/daily.md
+            git add -A
+            git commit -m "Daily log: $TODAY ($i/$N)"
+            sleep $((RANDOM % 20 + 5))
+          done
+          if [ "$N" -gt 0 ]; then git push; else echo "No commits this run"; fi
