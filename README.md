@@ -6,7 +6,7 @@
 <!-- Typing tagline -->
 <p align="center">
   <a href="https://asterwoin.com/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=36BCF7&center=true&vCenter=true&width=520&height=50&lines=Backend+%26+real-time+systems;Computer+vision+%E2%80%A2+YOLO+%2B+OpenCV;Unity+simulators+%26+XR;LeetCode+Top+2%25+%E2%80%A2+1900%2B+solved" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=36BCF7&center=true&vCenter=true&width=520&height=50&lines=Backend+%26+real-time+systems;Computer+vision+%E2%80%A2+YOLO+%2B+OpenCV;Unity+simulators+%26+XR;LeetCode+Top+2%25+%E2%80%A2+2000%2B+solved" alt="Typing SVG" />
   </a>
 </p>
 
@@ -32,7 +32,7 @@ I have **2+ years** of shipping production systems, from secure APIs to computer
 - ⚙️ **Backend:** ASP.NET Core, Node.js, REST APIs, JWT auth, real-time data routing
 - 👁️ **Computer Vision & AI:** YOLO, OpenCV, RAG with ChromaDB, LLM integrations
 - 🥽 **3D & XR:** Unity (URP, XR Toolkit, Netcode), Three.js, WebGL, WebRTC
-- 🧠 **Problem solving:** LeetCode Top 2%, with 1900+ problems solved
+- 🧠 **Problem solving:** LeetCode Top 2%, with 2000+ problems solved
 
 ## 🛣️ Journey So Far
 
@@ -111,7 +111,7 @@ I have **2+ years** of shipping production systems, from secure APIs to computer
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abhishek-k11&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&title_color=36BCF7" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=abhishek-k11&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&hide=contribs&title_color=36BCF7" height="165" />
   <img src="https://streak-stats.demolab.com?user=abhishek-k11&theme=tokyonight&hide_border=true" height="165" />
 </p>
 
@@ -124,7 +124,7 @@ I have **2+ years** of shipping production systems, from secure APIs to computer
 ## 🏆 Competitive Programming
 
 <p align="center">
-  <a href="https://leetcode.com/u/abhishek_k11/"><img src="https://img.shields.io/badge/LeetCode-Top%202%25%20·%20Max%202042%20·%201900%2B%20solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" height="34" /></a><br/>
+  <a href="https://leetcode.com/u/abhishek_k11/"><img src="https://img.shields.io/badge/LeetCode-Top%202%25%20·%20Max%202042%20·%202000%2B%20solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" height="34" /></a><br/>
   <a href="https://www.codechef.com/users/fever_note_00"><img src="https://img.shields.io/badge/CodeChef-1712%20·%20340%2B%20solved-5B4638?style=for-the-badge&logo=codechef&logoColor=white" height="34" /></a>
   <img src="https://img.shields.io/badge/Codeforces-Specialist%20·%201476-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" height="34" />
 </p>
