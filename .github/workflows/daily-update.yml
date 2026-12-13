@@ -1,0 +1,39 @@
+name: Daily update
+
+on:
+  schedule:
+    - cron: "17 4 * * *"    # 09:47 IST
+    - cron: "43 13 * * *"   # 19:13 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Record today's LeetCode progress
+        run: |
+          DATE=$(TZ=Asia/Kolkata date +%Y-%m-%d)
+          TIME=$(TZ=Asia/Kolkata date +%H:%M)
+          DATA=$(curl -s https://leetcode.com/graphql \
+            -H 'Content-Type: application/json' -H 'Referer: https://leetcode.com' \
+            -d '{"query":"query($u:String!){matchedUser(username:$u){submitStatsGlobal{acSubmissionNum{difficulty count}}} userContestRanking(username:$u){rating}}","variables":{"u":"abhishek_k11"}}' || true)
+          SOLVED=$(echo "$DATA" | jq -r '.data.matchedUser.submitStatsGlobal.acSubmissionNum[] | select(.difficulty=="All") | .count' 2>/dev/null || true)
+          RATING=$(echo "$DATA" | jq -r '.data.userContestRanking.rating // empty' 2>/dev/null | cut -d. -f1 || true)
+          mkdir -p logs
+          if [ ! -f logs/daily.md ]; then
+            printf "# Daily Log\n\nAuto-updated twice a day.\n\n| Date | Time (IST) | LeetCode solved | Contest rating |\n|---|---|---|---|\n" > logs/daily.md
+          fi
+          echo "| $DATE | $TIME | ${SOLVED:-n/a} | ${RATING:-n/a} |" >> logs/daily.md
+
+      - name: Commit and push
+        run: |
+          git config user.name "${{ github.repository_owner }}"
+          git config user.email "${{ vars.COMMIT_EMAIL }}"
+          git add -A
+          git commit -m "Daily log: $(TZ=Asia/Kolkata date '+%Y-%m-%d %H:%M')" || exit 0
+          git push
