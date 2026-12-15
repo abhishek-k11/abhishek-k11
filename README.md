@@ -143,7 +143,7 @@ I have **2+ years** of shipping production systems, from secure APIs to computer
 </p>
 
 - 🥇 **All India Rank 12** in IIT Guwahati Technothlon
-- 🎖️ **NTSE** qualified
+- 🎖️ **NTSE % KVPY** Stage 1 qualified
 - 🏅 **Gold Medalist** in the Cyber and Mathematics Olympiads
 
 ---
